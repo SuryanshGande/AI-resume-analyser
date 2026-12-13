@@ -22,8 +22,5 @@ Requires Python 3.10 or later and an OpenAI API key. API usage is billed by Open
 
 Run the tests with `pip install pytest` and then `pytest`.
 
-## Limitations
 
-The score is a model's opinion, not an applicant tracking system result, and can vary between runs. Scanned image resumes are not supported.
 
-Built with help from Claude, an AI model.
